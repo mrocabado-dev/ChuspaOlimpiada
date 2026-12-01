@@ -10,8 +10,6 @@ Asimismo, contempla el seguimiento de los resultados y del Medallero General, as
 
 La plataforma tiene como propósito facilitar la gestión y consulta de la información de las Olimpiadas, manteniendo como referencia las disposiciones oficiales de cada edición.
 
-La arquitectura del sistema y las tecnologías que se utilizarán se encuentran pendientes de definición y aprobación por parte del equipo del proyecto.
-
 ## Objetivo del Proyecto
 
 Diseñar e implementar una plataforma de registro de participantes, 
@@ -43,6 +41,14 @@ La plataforma resuelve los siguientes problemas clave:
 * **Dispersión de información:** Centraliza convocatorias, registros y resultados en un único punto oficial.
 * **Gestión manual e ineficiente:** Automatiza y agiliza la administración logística de las competencias de la Facultad Nacional de Ingeniería (UTO).
 * **Falta de trazabilidad:** Ofrece un seguimiento transparente y en tiempo real del progreso de las competencias académicas.
+
+## Stack tecnológico
+
+- **Django:** Framework web de Python para el desarrollo del backend y la lógica del sistema.
+- **Bootstrap:** Framework frontend para el diseño responsivo, los estilos y los componentes de la interfaz.
+- **HTMX:** Biblioteca para incorporar interactividad dinámica en el frontend mediante solicitudes HTTP y actualizaciones parciales de la página.
+- **PostgreSQL:** Sistema de gestión de bases de datos relacionales para almacenar y administrar la información del proyecto.
+
 ## Instalación
 
 *(Instrucciones de instalación próximamente)*
