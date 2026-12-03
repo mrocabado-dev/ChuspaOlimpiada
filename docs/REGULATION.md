@@ -25,7 +25,7 @@ reconocer el talento estudiantil.
 - Presentar documento de identidad y [certificado o constancia de estudiante] el día de la prueba.
 - Los estudiantes menores de edad deben contar con la autorización de su padre, madre o tutor.
 - Completar el pago de inscripción, si corresponde (ver `inscripciones.md`).
-- Aceptar este reglamento y las sanciones de `reglas-y-sanciones.md`.
+- Aceptar este reglamento y las sanciones de `reglas-sanciones.md`.
 
 ## 3. Criterios de evaluación y sistema de puntuación
 
