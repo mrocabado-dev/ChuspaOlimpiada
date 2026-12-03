@@ -4,15 +4,32 @@ Este documento describe el costo de inscripción, el método de pago y la valida
 
 ## 1. Costo de inscripción
 
-La inscripción tiene un costo de **Bs 20 por estudiante y por área**.
+El costo depende del área y de la unidad de cobro establecida para cada prueba. No debe aplicarse un monto único de Bs 20 a todas las inscripciones.
 
-| Áreas seleccionadas | Costo total |
+| Área | Costo | Unidad de cobro |
+| --- | ---: | --- |
+| Programación | Bs 30 | Por estudiante |
+| Redes y Ciberseguridad | Bs 30 | Por estudiante |
+| Robótica | Bs 25 | Por equipo |
+| Química | Bs 20 por prueba; Bs 40 si participa en ambas pruebas | Por estudiante y por prueba |
+| Demás áreas | Bs 20 | Por estudiante y por área |
+
+Para Química, la participación en una sola prueba (teórica o experimental) tiene un costo de Bs 20; la participación en ambas tiene un costo total de Bs 40 por estudiante.
+
+El importe de una inscripción se calcula sumando los costos que correspondan a las áreas y pruebas seleccionadas, respetando la unidad de cobro de cada una. Por ejemplo:
+
+| Selección | Costo |
 | --- | ---: |
-| 1 | Bs 20 |
-| 2 | Bs 40 |
-| 3 | Bs 60 |
+| Programación | Bs 30 por estudiante |
+| Redes y Ciberseguridad | Bs 30 por estudiante |
+| Robótica | Bs 25 por equipo |
+| Química: una prueba | Bs 20 por estudiante |
+| Química: ambas pruebas | Bs 40 por estudiante |
+| Una de las demás áreas | Bs 20 por estudiante y por área |
 
-En las inscripciones por delegación, el importe total es la suma de los importes de cada estudiante.
+En las inscripciones por delegación, el importe total es la suma de los importes correspondientes a cada estudiante y de los cargos por equipo que correspondan. En Robótica, el costo de Bs 25 se contabiliza por equipo, no por cada integrante. No se debe multiplicar ese importe por el número de estudiantes del equipo.
+
+Antes de confirmar el pago, el sistema debe mostrar el desglose por participante, área, prueba o equipo, de modo que el Tutor o responsable pueda verificar el total.
 
 ## 2. Método de pago
 
@@ -36,7 +53,7 @@ El método de pago principal es **QR Simple / banca móvil**:
 1. Al confirmar la inscripción, el pago queda en estado **pendiente**.
 2. El Tutor o el participante registra en el sistema el comprobante de pago, con su referencia de transacción.
 3. El sistema valida que:
-   - el monto pagado coincida con el importe total de la inscripción;
+   - el monto pagado coincida con el importe total calculado según las áreas, pruebas y equipos seleccionados;
    - la referencia de transacción no haya sido usada en otra inscripción;
    - el comprobante corresponda a la inscripción que se está pagando.
 4. Si la validación es correcta, el pago pasa a **confirmado** y la inscripción queda confirmada.
